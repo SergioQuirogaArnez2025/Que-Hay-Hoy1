@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+<title>Fexco | ¿Qué hay hoy?</title>
+
+<style>
+body {
+    background-color: #000;
+    color: #e2e2e2;
+    font-family: 'Manrope', sans-serif;
+}
+
+.hero {
+    background-image: url('imagenes/fexco.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9));
+}
+
+.card {
+    background: rgba(29,29,27,0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="sticky top-0 bg-black/80 backdrop-blur border-b border-zinc-800">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+<a href="index.html" class="text-xl font-bold">¿Qué hay hoy?</a>
+
+<nav class="hidden md:flex gap-8 text-sm uppercase">
+<a href="index.html" class="text-zinc-400 hover:text-white">Inicio</a>
+<a href="fexco.html" class="text-white border-b">Fexco</a>
+<a href="alice.html" class="text-zinc-400 hover:text-white">Alice</a>
+<a href="euphoria.html" class="text-zinc-400 hover:text-white">Euphoria</a>
+<a href="latirana.html" class="text-zinc-400 hover:text-white">La Tirana</a>
+</nav>
+
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero h-[500px] flex items-end px-6 pb-12 relative">
+<div class="overlay absolute inset-0"></div>
+
+<div class="relative z-10 max-w-7xl mx-auto">
+<h1 class="text-5xl font-bold mb-2">FEXCO FEST 2026</h1>
+<p class="text-zinc-300">Los mejores conciertos y eventos en Cochabamba.</p>
+</div>
+</section>
+
+<!-- EVENTOS -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+<h2 class="text-3xl mb-10">Eventos destacados</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<!-- KAPO -->
+<div class="card rounded-xl overflow-hidden">
+<img src="imagenes/kapo.jpg" class="w-full h-64 object-cover" alt="KAPO"/>
+
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">KAPO</h3>
+<p class="text-zinc-400 mb-4">30 de Abril</p>
+<p class="text-sm text-zinc-500 mb-4">Artista invitado: H1</p>
+<a href="https://www.facebook.com/share/p/1BFr43xQRz/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="bg-white text-black px-4 py-2 rounded inline-block hover:bg-zinc-200 transition">Ver evento</a>
+</div>
+</div>
+
+<!-- KJARKAS -->
+<div class="card rounded-xl overflow-hidden">
+<img src="imagenes/kjarkas.jpg" class="w-full h-64 object-cover" alt="LOS KJARKAS"/>
+
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">LOS KJARKAS</h3>
+<p class="text-zinc-400 mb-4">1 de Mayo</p>
+<p class="text-sm text-zinc-500 mb-4">Invitado: Waliki</p>
+<a href="https://www.facebook.com/share/p/1LB8hhFED2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="bg-white text-black px-4 py-2 rounded inline-block hover:bg-zinc-200 transition">Ver evento</a>
+</div>
+</div>
+
+<!-- HISTERIA -->
+<div class="card rounded-xl overflow-hidden">
+<img src="imagenes/histeria.jpg" class="w-full h-64 object-cover" alt="HISTERIA"/>
+
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2">HISTERIA</h3>
+<p class="text-zinc-400 mb-4">2 de Mayo</p>
+<p class="text-sm text-zinc-500 mb-4">Show en vivo</p>
+<a href="#" target="_blank" rel="noopener noreferrer" class="bg-white text-black px-4 py-2 rounded inline-block hover:bg-zinc-200 transition">Ver evento</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="border-t border-zinc-800 py-10 text-center text-zinc-500 text-sm">
+© 2026 ¿Qué hay hoy?
+</footer>
+
+</body>
+</html>
